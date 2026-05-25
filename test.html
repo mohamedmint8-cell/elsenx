@@ -1,0 +1,243 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ELSNX | Girls Accessories</title>
+  <meta name="description" content="ELSNX delivers premium black and gold girls' accessories with Vodafone Cash checkout and luxury packaging." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">ELSNX</a>
+      <button id="navToggle" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <div class="header-links">
+        <span class="web-address">elsnx.com</span>
+        <button id="languageBtn" class="icon-btn" aria-label="Toggle language" data-en="عربي" data-ar="EN">عربي</button>
+        <button id="cartBtn" class="icon-btn" aria-label="Open cart">🛒 <span id="cartCount">0</span></button>
+      </div>
+    </div>
+    <nav class="nav" id="mainNav">
+      <a href="#hero" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#products" data-en="Products" data-ar="المنتجات">Products</a>
+      <a href="#checkout" data-en="Checkout" data-ar="الشراء">Checkout</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    </nav>
+  </header>
+
+  <div id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <button class="drawer-close" id="drawerClose" aria-label="Close cart">×</button>
+      <div class="drawer-header">
+        <h3 id="drawerTitle" data-en="Your Cart" data-ar="سلتك">Your Cart</h3>
+        <p class="drawer-note" data-en="Review items before checkout." data-ar="راجع المنتجات قبل الدفع.">Review items before checkout.</p>
+      </div>
+      <ul class="drawer-items"></ul>
+      <p class="drawer-empty" data-en="Your cart is empty." data-ar="سلتك فارغة." hidden>Your cart is empty.</p>
+      <div class="drawer-total">
+        <span data-en="Total" data-ar="الإجمالي">Total</span>
+        <strong id="drawerTotal">0 EGP</strong>
+      </div>
+      <button class="btn primary drawer-go-checkout" id="drawerCheckout" data-en="Go to Checkout" data-ar="اذهب للدفع">Go to Checkout</button>
+    </aside>
+  </div>
+
+  <main>
+    <section id="hero" class="hero hero-black">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-en="Luxury accessories for girls" data-ar="إكسسوارات بنات فاخرة">Luxury accessories for girls</p>
+          <h1 data-en="ELSNX — Elegant girls' accessories" data-ar="ELSNX — إكسسوارات بنات أنيقة">ELSNX — Elegant girls' accessories</h1>
+          <p class="hero-text" data-en="Professional black and gold website for selling girls' accessories with VIP packaging and payment by Vodafone Cash." data-ar="موقع احترافي بالأسود والذهبي لبيع إكسسوارات البنات مع دفع من خلال فودافون كاش.">Professional black and gold website for selling girls' accessories with VIP packaging and payment by Vodafone Cash.</p>
+          <div class="hero-buttons">
+            <a class="btn primary" href="#products" data-en="Shop Now" data-ar="تسوق الآن">Shop Now</a>
+            <a class="btn ghost" href="#checkout" data-en="Checkout" data-ar="اكتمال الطلب">Checkout</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <span class="hero-badge" data-en="Best Seller" data-ar="الأكثر مبيعاً">Best Seller</span>
+            <h2 class="hero-product" data-en="ELSNX Signature Set" data-ar="طقم ELSNX المميز">ELSNX Signature Set</h2>
+            <p class="hero-detail" data-en="Premium gold & black bracelet with matching hair band. Perfect gift for her." data-ar="سوار ذهبي وأسود فاخر مع رباط شعر متناسق. هدية مثالية لها.">Premium gold & black bracelet with matching hair band. Perfect gift for her.</p>
+            <span class="hero-price">180 EGP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <div class="about-card">
+        <p class="eyebrow" data-en="Premium packaging, fast delivery" data-ar="تغليف فاخر، توصيل سريع">Premium packaging, fast delivery</p>
+        <h2 data-en="A boutique shopping experience for every girl" data-ar="تجربة تسوق بوتيكية لكل بنت">A boutique shopping experience for every girl</h2>
+        <p data-en="Every order arrives in elegant black and gold packaging, ready to gift or display." data-ar="كل طلب يصل بتغليف أسود وذهبي أنيق، جاهز كهدية أو عرض.">Every order arrives in elegant black and gold packaging, ready to gift or display.</p>
+      </div>
+    </section>
+
+    <section id="featured" class="features container">
+      <div class="feature-card dark-card">
+        <h3 data-en="Black & Gold Brand" data-ar="ماركة أسود وذهبي">Black & Gold Brand</h3>
+        <p data-en="High-end product display built for girls' accessories." data-ar="عرض منتجات فاخرة مصمم لإكسسوارات البنات">High-end product display built for girls' accessories.</p>
+      </div>
+      <div class="feature-card dark-card">
+        <h3 data-en="Vodafone Cash Payments" data-ar="دفع فودافون كاش">Vodafone Cash Payments</h3>
+        <p data-en="Secure checkout with Vodafone Cash and website order confirmation." data-ar="دفع آمن عبر فودافون كاش وتأكيد الطلب عبر الموقع">Secure checkout with Vodafone Cash and website order confirmation.</p>
+      </div>
+      <div class="feature-card dark-card">
+        <h3 data-en="Bilingual UI" data-ar="واجهة ثنائية اللغة">Bilingual UI</h3>
+        <p data-en="Switch between English and Arabic for every customer." data-ar="تحويل بين الإنجليزية والعربية لكل عملاء">Switch between English and Arabic for every customer.</p>
+      </div>
+    </section>
+
+    <section id="products" class="products container">
+      <div class="section-head">
+        <div>
+          <h2 data-en="Girls' Accessories" data-ar="إكسسوارات البنات">Girls' Accessories</h2>
+          <p data-en="Professionally curated collection of hair accessories, jewelry, and gift sets." data-ar="مجموعة مختارة باحتراف من إكسسوارات الشعر والمجوهرات والهدايا.">Professionally curated collection of hair accessories, jewelry, and gift sets.</p>
+        </div>
+        <span class="tag-line" data-en="Shop with confidence at elsnx.com" data-ar="تسوق بثقة على elsnx.com">Shop with confidence at elsnx.com</span>
+      </div>
+      <div class="products-grid">
+        <article class="product-card">
+          <span class="brand-tag">ELSNX</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=640&q=80" alt="Elegant Hair Band" />
+          <div class="product-info">
+            <h3 class="product-title-large" data-en="Elegant Hair Band" data-ar="رباط شعر أنيق">Elegant Hair Band</h3>
+            <p data-en="Silk bow hair band with gold detail." data-ar="رباط شعر حريري بتفاصيل ذهبية">Silk bow hair band with gold detail.</p>
+            <div class="product-meta">
+              <span class="price">150 EGP</span>
+              <button class="btn secondary add-cart" data-product="Elegant Hair Band" data-price="150" data-en="Add to Cart" data-ar="أضف إلى السلة">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <span class="brand-tag">ELSNX</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=640&q=80" alt="Charm Bracelet" />
+          <div class="product-info">
+            <h3 data-en="Charm Bracelet" data-ar="سوار تعويذة">Charm Bracelet</h3>
+            <p data-en="Delicate charms with luxury packaging." data-ar="تعويذات دقيقة مع تغليف فاخر">Delicate charms with luxury packaging.</p>
+            <div class="product-meta">
+              <span class="price">200 EGP</span>
+              <button class="btn secondary add-cart" data-product="Charm Bracelet" data-price="200" data-en="Add to Cart" data-ar="أضف إلى السلة">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <span class="brand-tag">ELSNX</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=640&q=80" alt="Luxury Necklace" />
+          <div class="product-info">
+            <h3 class="product-title-small" data-en="Luxury Necklace" data-ar="قلادة فاخرة">Luxury Necklace</h3>
+            <p data-en="Gold-plated necklace with crystal accents." data-ar="قلادة مطلية بالذهب بتفاصيل كريستالية">Gold-plated necklace with crystal accents.</p>
+            <div class="product-meta">
+              <span class="price">250 EGP</span>
+              <button class="btn secondary add-cart" data-product="Luxury Necklace" data-price="250" data-en="Add to Cart" data-ar="أضف إلى السلة">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <span class="brand-tag">ELSNX</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=640&q=80" alt="Gemstone Ring" />
+          <div class="product-info">
+            <h3 data-en="Gemstone Ring" data-ar="خاتم حجر كريم">Gemstone Ring</h3>
+            <p data-en="Colorful ring to elevate every outfit." data-ar="خاتم ملون يناسب كل إطلالة">Colorful ring to elevate every outfit.</p>
+            <div class="product-meta">
+              <span class="price">180 EGP</span>
+              <button class="btn secondary add-cart" data-product="Gemstone Ring" data-price="180" data-en="Add to Cart" data-ar="أضف إلى السلة">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <span class="brand-tag">ELSNX</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1541807084-5c52b6b5d6c8?auto=format&fit=crop&w=640&q=80" alt="Pearl Earrings" />
+          <div class="product-info">
+            <h3 data-en="Pearl Earrings" data-ar="أقراط اللؤلؤ">Pearl Earrings</h3>
+            <p data-en="Luxurious pearls for every occasion." data-ar="لآلئ فاخرة لكل مناسبة">Luxurious pearls for every occasion.</p>
+            <div class="product-meta">
+              <span class="price">130 EGP</span>
+              <button class="btn secondary add-cart" data-product="Pearl Earrings" data-price="130" data-en="Add to Cart" data-ar="أضف إلى السلة">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <span class="brand-tag">ELSNX</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1518679829208-08d7bdbddcd7?auto=format&fit=crop&w=640&q=80" alt="Gold Ring" />
+          <div class="product-info">
+            <h3 data-en="Gold Ring" data-ar="خاتم ذهبي">Gold Ring</h3>
+            <p data-en="Shimmering gold ring to complete any gift." data-ar="خاتم ذهبي متألق يكمل أي هدية">Shimmering gold ring to complete any gift.</p>
+            <div class="product-meta">
+              <span class="price">170 EGP</span>
+              <button class="btn secondary add-cart" data-product="Gold Ring" data-price="170" data-en="Add to Cart" data-ar="أضف إلى السلة">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="checkout" class="checkout container">
+      <div class="checkout-panel">
+        <div class="checkout-header">
+          <h2 data-en="Complete Your Order" data-ar="أكمل طلبك">Complete Your Order</h2>
+          <p data-en="Pay with Vodafone Cash and confirm your website address at elsnx.com." data-ar="ادفع بفودافون كاش وأكد عنوان موقعك على elsnx.com.">Pay with Vodafone Cash and confirm your website address at elsnx.com.</p>
+        </div>
+        <div class="cart-summary" id="cartSummary">
+          <h3 data-en="Cart Summary" data-ar="ملخص السلة">Cart Summary</h3>
+          <p class="empty-cart" data-en="Your cart is empty." data-ar="سلتك فارغة.">Your cart is empty.</p>
+          <ul class="cart-items"></ul>
+          <div class="cart-total">
+            <span data-en="Total" data-ar="الإجمالي">Total</span>
+            <strong id="cartTotal">0 EGP</strong>
+          </div>
+        </div>
+        <form id="checkoutForm" class="payment-form">
+          <label>
+            <span data-en="Full name" data-ar="الاسم الكامل">Full name</span>
+            <input type="text" id="customerName" placeholder="Jane Doe" data-en-placeholder="Jane Doe" data-ar-placeholder="اسمك الكامل" required />
+          </label>
+          <label>
+            <span data-en="Phone number" data-ar="رقم الهاتف">Phone number</span>
+            <input type="tel" id="customerPhone" placeholder="01012345678" data-en-placeholder="01012345678" data-ar-placeholder="01012345678" required />
+          </label>
+          <label>
+            <span data-en="Vodafone Cash Number" data-ar="رقم فودافون كاش">Vodafone Cash Number</span>
+            <input type="text" id="vodafoneCash" placeholder="01234567890" data-en-placeholder="01234567890" data-ar-placeholder="01234567890" required />
+          </label>
+          <label>
+            <span data-en="Website address" data-ar="عنوان الموقع">Website address</span>
+            <input type="url" id="websiteAddress" placeholder="https://elsnx.com" data-en-placeholder="https://elsnx.com" data-ar-placeholder="https://elsnx.com" required />
+          </label>
+          <button class="btn primary" type="submit" data-en="Pay with Vodafone Cash" data-ar="ادفع بفودافون كاش">Pay with Vodafone Cash</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <div class="contact-card">
+        <div>
+          <h2 data-en="Need help?" data-ar="هل تحتاج مساعدة؟">Need help?</h2>
+          <p data-en="Contact us at info@elsnx.com or visit elsnx.com for support." data-ar="تواصل معنا على info@elsnx.com أو زور elsnx.com للدعم.">Contact us at info@elsnx.com or visit elsnx.com for support.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo">ELSNX</p>
+        <p class="footer-note" data-en="Girls' accessories with premium black and gold design." data-ar="إكسسوارات البنات بتصميم أسود وذهبي فاخر.">Girls' accessories with premium black and gold design.</p>
+      </div>
+      <div class="footer-info">
+        <a href="https://elsnx.com" target="_blank" rel="noreferrer">elsnx.com</a>
+        <a href="mailto:info@elsnx.com">info@elsnx.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
